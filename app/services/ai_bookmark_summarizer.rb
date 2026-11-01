@@ -5,9 +5,7 @@ class AiBookmarkSummarizer
 
     chat = RubyLLM.chat(model: model)
                   .with_instructions(developer_prompt)
-                  .with_params(
-                    reasoning_effort: "medium"
-                  )
+                  .with_thinking(effort: :medium)
 
     response = chat.ask(user_prompt)
     response&.content

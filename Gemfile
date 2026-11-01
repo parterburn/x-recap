@@ -13,7 +13,9 @@ gem "faraday"
 gem "faraday-retry"
 
 # LLM client for the AI digest. Multi-provider
-gem "ruby_llm"
+gem "ruby_llm", "~> 2.1.0"
+# ActiveSupport < 8.1.4 still passes quirks_mode to JSON.generate; keep JSON 2.
+gem "json", "< 3"
 
 # Loads .env in development.
 gem "dotenv", require: false

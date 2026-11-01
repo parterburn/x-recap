@@ -81,7 +81,7 @@ This service has two pieces on Railway:
 | `USER_EMAIL` | The single user this app runs for. The digest is sent here. |
 | `X_CLIENT_ID` | From [developer.x.com](https://developer.x.com). |
 | `X_CLIENT_SECRET` | From [developer.x.com](https://developer.x.com). |
-| `AI_MODEL` | Required model for `AiBookmarkSummarizer`, e.g. `grok-4.3` or `gpt-5.5`. |
+| `AI_MODEL` | Required model for `AiBookmarkSummarizer`, e.g. `grok-4.7` or `gpt-5.5`. |
 | `XAI_API_KEY` | Required when `AI_MODEL` is a Grok/xAI model. |
 | `OPENAI_API_KEY` | Required when `AI_MODEL` is an OpenAI model. |
 | `MAILGUN_API_KEY` | Mailgun account API key. |
