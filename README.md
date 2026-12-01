@@ -105,6 +105,8 @@ DATABASE_URL=$(railway variables --json | jq -r '.DATABASE_PUBLIC_URL') \
 
 Railway is per-second usage-billed; cron services only consume resources during the brief execution window, so this workload is rounding-error-level for a typical Hobby ($5/mo credit) or Pro ($20/mo credit) plan.
 
+[❤️ Sponsor this project](https://github.com/sponsors/parterburn)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
